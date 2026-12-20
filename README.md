@@ -190,7 +190,5 @@ jobportfolio-mernstack/
 This project is open source and available under the MIT License.
 
 ## Contact
+S.Bhargavi - 231fa04992@gmail.com
 
-Krishna Veni - 231fa04835@gmail.com
-
-Project Link: [https://github.com/krishnavenikv7/jobportfolio-mernstack](https://github.com/krishnavenikv7/jobportfolio-mernstack)
